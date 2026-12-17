@@ -18,3 +18,10 @@ Opening lines used (do not repeat within 14 days):
 Images used: talala-01 (reused: only confirmed Talala image), compound-10, butterfly-12, daily7/sarai-26 (cropped), kinda-finishing-kitchen-06 (already enhanced), daily7/sarai-37, compound-01/02/08 (cropped)
 Avoid: compound-17, compound-11 (same as compound-16), compound-07 and compound-12 (show villas)
 Note: after this day every usable media/compound apartment photo has been used within 14 days (01-06, 08-10, 13-16). New Taj City apartment photos are needed; otherwise reuse the least recently used (compound-09, 06, 16, 03 from Dec 15).
+
+Rewritten by hand on Dec 17 after the user disliked the jokey lifestyle hooks (posts 3–7). New opening lines:
+- 54%… ده مش تخفيضات آخر الموسم
+- كل واحد فينا قال مرة: «يا ريتني اشتريت من 5 سنين»
+- فيلا متشطبة… واستلام فوري… وخصم 35% كاش؟!
+- ينفع تدفع 5% بس… وتختار تراس ولا جاردن؟!
+- خصم 54%… على شقة قدام المطار؟!
