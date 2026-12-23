@@ -6,4 +6,5 @@
 - talala-06-family-zones-night.jpg — "WELLNESS AND FAMILY ZONES" (frame 16.8s). General / family posts.
 - talala-07-standalone.jpg — standalone villa, "Standalone units offering you the ultimate privacy" (frame 3.8s of media/video/talala-standalone.mp4). Villa posts.
 Frames 03–06 come from a 720p video, upscaled with enhance_image.py; fine for the feed but softer than a real photo.
-Do NOT use the 17.5s+ frames of offer-talala-starts.mp4 (4% down payment — unconfirmed number) or talala-02.jpg (not confirmed as Talala).
+- talala-08-offer-4pct.jpg — official offer frame "4% DOWN PAYMENT, INSTALLMENTS UP TO 15 YEARS" (frame 19.5s). 4% confirmed by the user on Dec 23 2026. Payment-focused posts.
+Do NOT use talala-02.jpg (not confirmed as Talala).
